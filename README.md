@@ -1,5 +1,5 @@
 
-# Project Ascend – Personal Portfolio
+# Personal Portfolio
 
 A personal ecosystem to organise, track and showcase my professional journey, technical skills, projects, and continuous career development.
 
